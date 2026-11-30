@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="60%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f38"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16263f" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-60%" width="180%" height="220%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <rect width="900" height="520" fill="url(#grid)" opacity="0.55"/>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="22" width="820" height="40" rx="8" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+  <circle cx="62" cy="42" r="4.5" fill="#f6ad55" opacity="0.75"/>
+  <circle cx="79" cy="42" r="4.5" fill="#4fd1c5" opacity="0.6"/>
+  <circle cx="96" cy="42" r="4.5" fill="#2d4a6b"/>
+  <text x="116" y="47" fill="#7f9bbb" font-family="Consolas, Microsoft YaHei, monospace" font-size="15">desk-lighting / 3-point self-check</text>
+  <text x="838" y="47" text-anchor="end" fill="#3d5570" font-family="Consolas, monospace" font-size="15">3 spots</text>
+
+  <rect x="40" y="78" width="4" height="30" rx="2" fill="#f6ad55"/>
+  <text x="56" y="101" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="bold">三个位置，看你的灯位对不对</text>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="124" width="540" height="368" rx="10" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+  <text x="62" y="152" fill="#5f7d9c" font-family="Consolas, monospace" font-size="12">TOP VIEW / DESK</text>
+
+  <rect x="88" y="168" width="444" height="122" rx="5" fill="#122a3f" stroke="#3d5f85" stroke-width="1.5"/>
+  <rect x="100" y="180" width="420" height="98" rx="3" fill="#0a1c30" stroke="#2d4a6b"/>
+  <text x="310" y="234" text-anchor="middle" fill="#4fd1c5" font-family="Consolas, monospace" font-size="18">MONITOR</text>
+  <text x="310" y="258" text-anchor="middle" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="12">屏幕是屋里最亮的东西</text>
+
+  <rect x="84" y="306" width="38" height="24" rx="3" fill="#16324a" stroke="#4fd1c5" stroke-width="2" filter="url(#glow)"/>
+  <text x="103" y="323" text-anchor="middle" fill="#7ee0d5" font-family="Consolas, monospace" font-size="12" font-weight="bold">A</text>
+  <text x="130" y="323" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="13">键盘最远端</text>
+
+  <rect x="300" y="348" width="46" height="30" rx="3" fill="#16324a" stroke="#4fd1c5" stroke-width="2" filter="url(#glow)"/>
+  <text x="323" y="369" text-anchor="middle" fill="#7ee0d5" font-family="Consolas, monospace" font-size="12" font-weight="bold">B</text>
+  <text x="356" y="369" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="13">鼠标垫边界</text>
+
+  <rect x="76" y="290" width="458" height="3" rx="1" fill="#f6ad55" opacity="0.9" filter="url(#glow)"/>
+  <circle cx="490" cy="292" r="14" fill="#f6ad55" opacity="0.2"/>
+  <text x="490" y="297" text-anchor="middle" fill="#f6ad55" font-family="Consolas, monospace" font-size="13" font-weight="bold">C</text>
+  <text x="400" y="316" fill="#f7c98b" font-family="Microsoft YaHei, sans-serif" font-size="12">屏幕下沿与桌面交界</text>
+
+  <rect x="84" y="400" width="448" height="66" rx="6" fill="#122a3f" stroke="#2d4a6b"/>
+  <text x="102" y="426" fill="#8fb3cf" font-family="Microsoft YaHei, sans-serif" font-size="14">判据：这三处如果全靠屏幕溢出来的光照亮</text>
+  <text x="102" y="452" fill="#f6ad55" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">说明灯位是残缺的，灯带买多亮都没用</text>
+
+  <g filter="url(#soft)">
+    <rect x="604" y="124" width="256" height="112" rx="10" fill="#0f2035" stroke="#2d4a6b" stroke-width="1.2"/>
+    <rect x="604" y="248" width="256" height="112" rx="10" fill="#0f2035" stroke="#2d4a6b" stroke-width="1.2"/>
+    <rect x="604" y="372" width="256" height="120" rx="10" fill="#0f2035" stroke="#1e5a55" stroke-width="1.6"/>
+  </g>
+
+  <circle cx="634" cy="158" r="13" fill="#4fd1c5" opacity="0.18"/>
+  <text x="634" y="163" text-anchor="middle" fill="#4fd1c5" font-family="Consolas, monospace" font-size="13" font-weight="bold">A</text>
+  <text x="658" y="163" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="bold">任务光够不够</text>
+  <text x="624" y="196" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="13">键盘远端不该在阴影里</text>
+  <text x="624" y="220" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="12">挂灯照亮操作区，光不上屏</text>
+
+  <circle cx="634" cy="282" r="13" fill="#4fd1c5" opacity="0.18"/>
+  <text x="634" y="287" text-anchor="middle" fill="#4fd1c5" font-family="Consolas, monospace" font-size="13" font-weight="bold">B</text>
+  <text x="658" y="287" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="bold">手边有没有光</text>
+  <text x="624" y="320" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="13">鼠标垫边界也要被覆盖</text>
+  <text x="624" y="344" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="12">别让手在亮处、桌面在暗处</text>
+
+  <circle cx="634" cy="406" r="13" fill="#f6ad55" opacity="0.18"/>
+  <text x="634" y="411" text-anchor="middle" fill="#f6ad55" font-family="Consolas, monospace" font-size="13" font-weight="bold">C</text>
+  <text x="658" y="411" fill="#ffd7a8" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="bold">反差压没压住</text>
+  <text x="624" y="444" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="13">屏幕下沿墙面要有一层柔光</text>
+  <text x="624" y="468" fill="#f6ad55" font-family="Microsoft YaHei, sans-serif" font-size="12">这才是那盏"看不见的灯"</text>
+</svg>

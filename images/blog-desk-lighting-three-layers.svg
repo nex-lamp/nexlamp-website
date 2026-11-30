@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="60%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f38"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16263f" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-60%" width="180%" height="220%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="taskBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4fd1c5" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#4fd1c5" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="biasBeam" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6ad55" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#f6ad55" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <rect width="900" height="520" fill="url(#grid)" opacity="0.55"/>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="22" width="820" height="40" rx="8" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+  <circle cx="62" cy="42" r="4.5" fill="#f6ad55" opacity="0.75"/>
+  <circle cx="79" cy="42" r="4.5" fill="#4fd1c5" opacity="0.6"/>
+  <circle cx="96" cy="42" r="4.5" fill="#2d4a6b"/>
+  <text x="116" y="47" fill="#7f9bbb" font-family="Consolas, Microsoft YaHei, monospace" font-size="15">desk-lighting / three-layers</text>
+  <text x="838" y="47" text-anchor="end" fill="#3d5570" font-family="Consolas, monospace" font-size="15">3 layers</text>
+
+  <rect x="40" y="78" width="4" height="30" rx="2" fill="#4fd1c5"/>
+  <text x="56" y="101" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="bold">桌面不是一盏灯，是三种光</text>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="124" width="820" height="196" rx="10" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+
+  <rect x="64" y="146" width="310" height="9" rx="4" fill="#4fd1c5" opacity="0.85" filter="url(#glow)"/>
+  <rect x="112" y="155" width="6" height="44" fill="#4fd1c5" opacity="0.5"/>
+  <path d="M 112 199 L 138 199 L 232 272 L 84 272 Z" fill="url(#taskBeam)"/>
+  <text x="76" y="184" fill="#4fd1c5" font-family="Microsoft YaHei, sans-serif" font-size="14">屏幕挂灯 · 非对称光路</text>
+  <text x="242" y="258" fill="#7ee0d5" font-family="Microsoft YaHei, sans-serif" font-size="13">只照桌面和键盘</text>
+
+  <rect x="474" y="172" width="164" height="92" rx="7" fill="#142e49" stroke="#3d5f85" stroke-width="1.4"/>
+  <rect x="484" y="182" width="144" height="72" rx="3" fill="#0a1c30" stroke="#2d4a6b"/>
+  <text x="556" y="222" text-anchor="middle" fill="#4fd1c5" font-family="Consolas, monospace" font-size="12">SCREEN</text>
+  <rect x="556" y="264" width="8" height="22" fill="#2d4a6b"/>
+  <rect x="522" y="286" width="68" height="5" rx="2" fill="#2d4a6b"/>
+  <path d="M 640 204 L 812 152 L 812 274 L 640 236 Z" fill="url(#biasBeam)"/>
+  <path d="M 636 218 Q 740 204 812 174" fill="none" stroke="#f6ad55" stroke-width="1.6" opacity="0.75" stroke-dasharray="5 4"/>
+  <path d="M 636 226 Q 740 224 812 218" fill="none" stroke="#f6ad55" stroke-width="1.6" opacity="0.75" stroke-dasharray="5 4"/>
+  <text x="676" y="146" fill="#f6ad55" font-family="Microsoft YaHei, sans-serif" font-size="14">显示器背后 · 洗墙光</text>
+  <text x="742" y="258" fill="#f7c98b" font-family="Microsoft YaHei, sans-serif" font-size="13">压低屏幕与墙的反差</text>
+
+  <rect x="40" y="292" width="820" height="6" rx="3" fill="#3d5f85"/>
+  <rect x="40" y="298" width="820" height="6" fill="#142e49"/>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="344" width="256" height="148" rx="10" fill="#0f2035" stroke="#2d4a6b" stroke-width="1.2"/>
+    <rect x="322" y="344" width="256" height="148" rx="10" fill="#0f2035" stroke="#1e5a55" stroke-width="1.6"/>
+    <rect x="604" y="344" width="256" height="148" rx="10" fill="#0f2035" stroke="#2d4a6b" stroke-width="1.2"/>
+  </g>
+
+  <circle cx="72" cy="380" r="15" fill="#4fd1c5" opacity="0.18"/>
+  <text x="72" y="386" text-anchor="middle" fill="#4fd1c5" font-family="Consolas, monospace" font-size="16" font-weight="bold">01</text>
+  <text x="98" y="386" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">任务光</text>
+  <text x="60" y="424" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">屏幕挂灯 / 照亮桌面键盘</text>
+  <text x="60" y="450" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">光线避开屏幕，不反光</text>
+  <text x="60" y="476" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="13">缺了它：手边一片黑</text>
+
+  <circle cx="354" cy="380" r="15" fill="#f6ad55" opacity="0.18"/>
+  <text x="354" y="386" text-anchor="middle" fill="#f6ad55" font-family="Consolas, monospace" font-size="16" font-weight="bold">02</text>
+  <text x="380" y="386" fill="#ffd7a8" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">偏置光</text>
+  <text x="342" y="424" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">显示器背后，往墙上打光</text>
+  <text x="342" y="450" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">看不见，但眼睛最需要</text>
+  <text x="342" y="476" fill="#f6ad55" font-family="Microsoft YaHei, sans-serif" font-size="13">缺了它：灯全开眼睛还累</text>
+
+  <circle cx="636" cy="380" r="15" fill="#a78bfa" opacity="0.18"/>
+  <text x="636" y="386" text-anchor="middle" fill="#a78bfa" font-family="Consolas, monospace" font-size="16" font-weight="bold">03</text>
+  <text x="662" y="386" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">氛围光</text>
+  <text x="624" y="424" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">灯带 / 光板，纯情绪价值</text>
+  <text x="624" y="450" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">主色留一两种，动态留一处</text>
+  <text x="624" y="476" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="13">抢在前两种前面＝翻车</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="60%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f38"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16263f" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-60%" width="180%" height="220%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="900" height="520" fill="url(#bg)"/>
+  <rect width="900" height="520" fill="url(#grid)" opacity="0.55"/>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="22" width="820" height="40" rx="8" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+  <circle cx="62" cy="42" r="4.5" fill="#f6ad55" opacity="0.75"/>
+  <circle cx="79" cy="42" r="4.5" fill="#4fd1c5" opacity="0.6"/>
+  <circle cx="96" cy="42" r="4.5" fill="#2d4a6b"/>
+  <text x="116" y="47" fill="#7f9bbb" font-family="Consolas, Microsoft YaHei, monospace" font-size="15">desk-lighting / buying-checklist</text>
+  <text x="838" y="47" text-anchor="end" fill="#3d5570" font-family="Consolas, monospace" font-size="15">4 hard specs</text>
+
+  <rect x="40" y="78" width="4" height="30" rx="2" fill="#4fd1c5"/>
+  <text x="56" y="101" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="bold">屏幕挂灯：先看光路，再看参数</text>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="124" width="398" height="148" rx="10" fill="#0f2035" stroke="#1e5a55" stroke-width="1.6"/>
+    <rect x="462" y="124" width="398" height="148" rx="10" fill="#0f2035" stroke="#2d4a6b" stroke-width="1.2"/>
+    <rect x="40" y="286" width="398" height="148" rx="10" fill="#0f2035" stroke="#2d4a6b" stroke-width="1.2"/>
+    <rect x="462" y="286" width="398" height="148" rx="10" fill="#0f2035" stroke="#2d4a6b" stroke-width="1.2"/>
+  </g>
+
+  <circle cx="72" cy="160" r="15" fill="#4fd1c5" opacity="0.18"/>
+  <text x="72" y="166" text-anchor="middle" fill="#4fd1c5" font-family="Consolas, monospace" font-size="16" font-weight="bold">01</text>
+  <text x="98" y="166" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">非对称光路</text>
+  <text x="60" y="204" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">光压到桌面，避开屏幕</text>
+  <text x="60" y="230" fill="#7ee0d5" font-family="Microsoft YaHei, sans-serif" font-size="14">这是挂灯和普通台灯的根本区别</text>
+  <text x="60" y="256" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="13">镜面屏、曲面屏尤其要看</text>
+
+  <circle cx="494" cy="160" r="15" fill="#4fd1c5" opacity="0.18"/>
+  <text x="494" y="166" text-anchor="middle" fill="#4fd1c5" font-family="Consolas, monospace" font-size="16" font-weight="bold">02</text>
+  <text x="520" y="166" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">照度与均匀度</text>
+  <text x="482" y="204" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">GB/T 9473-2022 AA 级：中心 ≥500 lx</text>
+  <text x="482" y="230" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">均匀度 ≤3，越接近 1 越平整</text>
+  <text x="482" y="256" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="13">别只看"亮不亮"</text>
+
+  <circle cx="72" cy="322" r="15" fill="#f6ad55" opacity="0.18"/>
+  <text x="72" y="328" text-anchor="middle" fill="#f6ad55" font-family="Consolas, monospace" font-size="16" font-weight="bold">03</text>
+  <text x="98" y="328" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">蓝光 RG0</text>
+  <text x="60" y="366" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">GB 40070-2021：读写灯具应达 RG0</text>
+  <text x="60" y="392" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">全亮度档位都要满足，不只看最高档</text>
+  <text x="60" y="418" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="13">Ra≥80 是底线，修图看设计往上加</text>
+
+  <circle cx="494" cy="322" r="15" fill="#a78bfa" opacity="0.18"/>
+  <text x="494" y="328" text-anchor="middle" fill="#a78bfa" font-family="Consolas, monospace" font-size="16" font-weight="bold">04</text>
+  <text x="520" y="328" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">频闪与适配</text>
+  <text x="482" y="366" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">手机慢动作拍灯面，看有无周期性变暗</text>
+  <text x="482" y="392" fill="#9bb6d0" font-family="Microsoft YaHei, sans-serif" font-size="14">厚边框、曲面屏先量挂夹能不能卡</text>
+  <text x="482" y="418" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="13">无线旋钮、自动感光是加分项</text>
+
+  <rect x="40" y="456" width="820" height="44" rx="8" fill="#122a3f" stroke="#2d4a6b" stroke-width="1"/>
+  <text x="60" y="483" fill="#8fb3cf" font-family="Microsoft YaHei, sans-serif" font-size="15">花钱顺序</text>
+  <text x="152" y="483" fill="#4fd1c5" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">屏幕挂灯</text>
+  <text x="242" y="483" fill="#3d5570" font-family="Consolas, monospace" font-size="15">&gt;</text>
+  <text x="264" y="483" fill="#f6ad55" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">显示器背光</text>
+  <text x="384" y="483" fill="#3d5570" font-family="Consolas, monospace" font-size="15">&gt;</text>
+  <text x="406" y="483" fill="#a78bfa" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">桌沿氛围</text>
+  <text x="514" y="483" fill="#3d5570" font-family="Consolas, monospace" font-size="15">&gt;</text>
+  <text x="536" y="483" fill="#7f9bbb" font-family="Microsoft YaHei, sans-serif" font-size="15">RGB 装饰</text>
+  <text x="838" y="483" text-anchor="end" fill="#5f7d9c" font-family="Microsoft YaHei, sans-serif" font-size="13">先功能，后氛围，最后灯效</text>
+</svg>
