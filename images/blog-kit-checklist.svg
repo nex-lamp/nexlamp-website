@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="60%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f38"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16263f" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-60%" width="180%" height="220%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <rect width="900" height="560" fill="url(#grid)" opacity="0.55"/>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="22" width="820" height="40" rx="8" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+  <circle cx="62" cy="42" r="4.5" fill="#4fd1c5" opacity="0.8"/>
+  <circle cx="79" cy="42" r="4.5" fill="#4fd1c5" opacity="0.45"/>
+  <circle cx="96" cy="42" r="4.5" fill="#2d4a6b"/>
+  <text x="116" y="47" fill="#7f9bbb" font-family="Consolas, Microsoft YaHei, monospace" font-size="15">smart-kit / pre-order-check</text>
+  <text x="838" y="47" text-anchor="end" fill="#3d5570" font-family="Consolas, monospace" font-size="15">4 + 3</text>
+
+  <rect x="40" y="82" width="4" height="30" rx="2" fill="#4fd1c5"/>
+  <text x="56" y="106" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="bold">下单前四问，收货时三步</text>
+  <text x="56" y="130" fill="#7f9bbb" font-family="Microsoft YaHei, sans-serif" font-size="14">把“我以为”变成逐盏确认，后面就不会有场景断层</text>
+
+  <!-- 左：下单前四问 -->
+  <g filter="url(#soft)">
+    <rect x="40" y="152" width="415" height="360" rx="10" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1.4"/>
+  </g>
+  <rect x="40" y="152" width="415" height="5" rx="2" fill="#4fd1c5" filter="url(#glow)"/>
+  <text x="62" y="188" fill="#4fd1c5" font-family="Consolas, Microsoft YaHei, monospace" font-size="17" font-weight="bold">BEFORE / 下单前四问</text>
+
+  <circle cx="76" cy="224" r="14" fill="#14364a" stroke="#4fd1c5" stroke-width="1"/>
+  <text x="76" y="229" text-anchor="middle" fill="#7ee0d5" font-family="Consolas, monospace" font-size="12">01</text>
+  <text x="102" y="221" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">逐 SKU 看“是否智能操控”</text>
+  <text x="102" y="242" fill="#8fa8c0" font-family="Microsoft YaHei, sans-serif" font-size="12">别只看套装标题那一句</text>
+
+  <circle cx="76" cy="288" r="14" fill="#14364a" stroke="#4fd1c5" stroke-width="1"/>
+  <text x="76" y="293" text-anchor="middle" fill="#7ee0d5" font-family="Consolas, monospace" font-size="12">02</text>
+  <text x="102" y="285" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">先锁定单一生态版本</text>
+  <text x="102" y="306" fill="#8fa8c0" font-family="Microsoft YaHei, sans-serif" font-size="12">不同语音版硬件不兼容，固件也换不过来</text>
+
+  <circle cx="76" cy="352" r="14" fill="#14364a" stroke="#4fd1c5" stroke-width="1"/>
+  <text x="76" y="357" text-anchor="middle" fill="#7ee0d5" font-family="Consolas, monospace" font-size="12">03</text>
+  <text x="102" y="349" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">问客服：每一盏都含模块吗</text>
+  <text x="102" y="370" fill="#8fa8c0" font-family="Microsoft YaHei, sans-serif" font-size="12">要具体到卧室灯、餐厅灯、过道灯</text>
+
+  <circle cx="76" cy="416" r="14" fill="#14364a" stroke="#4fd1c5" stroke-width="1"/>
+  <text x="76" y="421" text-anchor="middle" fill="#7ee0d5" font-family="Consolas, monospace" font-size="12">04</text>
+  <text x="102" y="413" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">总价拆到单灯再看</text>
+  <text x="102" y="434" fill="#8fa8c0" font-family="Microsoft YaHei, sans-serif" font-size="12">套装便宜在哪一盏，心里要有数</text>
+
+  <text x="62" y="483" fill="#54708f" font-family="Consolas, monospace" font-size="12">verify each SKU, not the title</text>
+
+  <!-- 右：收货三步 -->
+  <g filter="url(#soft)">
+    <rect x="475" y="152" width="385" height="360" rx="10" fill="#0d1f38" stroke="#5a4527" stroke-width="1.4"/>
+  </g>
+  <rect x="475" y="152" width="385" height="5" rx="2" fill="#f6ad55" filter="url(#glow)"/>
+  <text x="497" y="188" fill="#f6ad55" font-family="Consolas, Microsoft YaHei, monospace" font-size="17" font-weight="bold">ON ARRIVAL / 收货三步</text>
+
+  <rect x="497" y="212" width="36" height="36" rx="7" fill="#43301a" stroke="#f6ad55" stroke-width="1"/>
+  <text x="515" y="236" text-anchor="middle" fill="#f7c98a" font-family="Consolas, monospace" font-size="16">1</text>
+  <text x="547" y="226" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">逐盏通电试亮，听有没有异响</text>
+  <text x="547" y="246" fill="#8fa8c0" font-family="Microsoft YaHei, sans-serif" font-size="12">灯芯全亮、无嗡嗡声再装</text>
+
+  <rect x="497" y="290" width="36" height="36" rx="7" fill="#43301a" stroke="#f6ad55" stroke-width="1"/>
+  <text x="515" y="314" text-anchor="middle" fill="#f7c98a" font-family="Consolas, monospace" font-size="16">2</text>
+  <text x="547" y="304" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">客厅试 APP，卧室试墙壁开关</text>
+  <text x="547" y="324" fill="#8fa8c0" font-family="Microsoft YaHei, sans-serif" font-size="12">当场试出控制边界，别等装完</text>
+
+  <rect x="497" y="368" width="36" height="36" rx="7" fill="#43301a" stroke="#f6ad55" stroke-width="1"/>
+  <text x="515" y="392" text-anchor="middle" fill="#f7c98a" font-family="Consolas, monospace" font-size="16">3</text>
+  <text x="547" y="382" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="bold">确认拆旧与安装范围</text>
+  <text x="547" y="402" fill="#8fa8c0" font-family="Microsoft YaHei, sans-serif" font-size="12">打孔、吊顶加固是否包含，问清楚</text>
+
+  <g filter="url(#soft)">
+    <rect x="497" y="448" width="341" height="42" rx="7" fill="#142e49" stroke="#2d4a6b" stroke-width="1"/>
+  </g>
+  <text x="515" y="474" fill="#9dbbd6" font-family="Microsoft YaHei, sans-serif" font-size="13">装吊顶前，把检修口位置一起定了</text>
+
+  <text x="40" y="540" fill="#3d5570" font-family="Consolas, Microsoft YaHei, monospace" font-size="12">smart-light kit checklist / 2026-12</text>
+</svg>
