@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Security Headers (via meta, GitHub Pages does not support custom HTTP headers) -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://hm.baidu.com https://zz.bdstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://hm.baidu.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+
+    <title>The Lights Still Turn On at Summer Time: Why Smart Lighting Schedules Drift Every Season | 耐利普科技技术博客</title>
+    <meta name="description" content="Why a smart lighting schedule written as a fixed clock time quietly breaks every autumn: the three layers of sun-driven triggers, why a lux sensor should never be the only condition, and the simple rule of the clock for people and the sun for lights.">
+    <meta name="keywords" content="智能照明,LED驱动电源">
+    <link rel="canonical" href="https://www.nexlamp.com/dist/blog/the-lights-still-turn-on-at-summer-time-why-smart-lighting-schedules-drift-every.html">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💡</text></svg>">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="The Lights Still Turn On at Summer Time: Why Smart Lighting Schedules Drift Every Season | 耐利普科技">
+    <meta property="og:description" content="Why a smart lighting schedule written as a fixed clock time quietly breaks every autumn: the three layers of sun-driven triggers, why a lux sensor should never be the only condition, and the simple rule of the clock for people and the sun for lights.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.nexlamp.com/dist/blog/the-lights-still-turn-on-at-summer-time-why-smart-lighting-schedules-drift-every.html">
+    <meta property="og:image" content="https://www.nexlamp.com/images/blog-default.jpg">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="article:published_time" content="2026-12-02">
+    <meta property="article:author" content="耐利普科技">
+    <meta property="article:section" content="技术文章">
+
+    <!-- JSON-LD Article -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "The Lights Still Turn On at Summer Time: Why Smart Lighting Schedules Drift Every Season",
+      "description": "Why a smart lighting schedule written as a fixed clock time quietly breaks every autumn: the three layers of sun-driven triggers, why a lux sensor should never be the only condition, and the simple rule of the clock for people and the sun for lights.",
+      "datePublished": "2026-12-02",
+      "author": {
+        "@type": "Organization",
+        "name": "Nexlamp Technology Co., Ltd.",
+        "url": "https://www.nexlamp.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Nexlamp Technology Co., Ltd.",
+        "telephone": "+86-13825496855",
+        "url": "https://www.nexlamp.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.nexlamp.com/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.nexlamp.com/dist/blog/the-lights-still-turn-on-at-summer-time-why-smart-lighting-schedules-drift-every.html"
+      }
+    }
+    </script>
+
+    <!-- JSON-LD BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://www.nexlamp.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "技术文章",
+          "item": "https://www.nexlamp.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Lights Still Turn On at Summer Time: Why Smart Lighting Schedules Drift Every Season",
+          "item": "https://www.nexlamp.com/dist/blog/the-lights-still-turn-on-at-summer-time-why-smart-lighting-schedules-drift-every.html"
+        }
+      ]
+    }
+    </script>
+    <!-- Baidu Analytics -->
+    <script>
+    var _hmt = _hmt || [];
+    (function() {
+      var hm = document.createElement("script");
+      hm.src = "https://hm.baidu.com/hm.js?ec7bfdab22585165de996fb6080c62c3";
+      var s = document.getElementsByTagName("script")[0]; 
+      s.parentNode.insertBefore(hm, s);
+    })();
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="container nav-main">
+            <a href="../../index.html" class="logo" aria-label="耐利普科技首页">
+                <span class="logo-icon">💡</span>
+                <div class="logo-text">
+                    <span class="logo-en">NEXLAMP</span>
+                    <span class="logo-cn">耐利普科技</span>
+                </div>
+            </a>
+            <button class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger"></span>
+            </button>
+            <ul id="nav-menu" class="nav-menu" role="menubar">
+                <li role="none"><a href="../../index.html" role="menuitem">首页</a></li>
+                <li role="none"><a href="../../products.html" role="menuitem">产品中心</a></li>
+                <li role="none"><a href="../../blog.html" class="active" role="menuitem">技术文章</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <nav aria-label="面包屑导航">
+                    <ol class="breadcrumb">
+                        <li><a href="../../index.html">首页</a></li>
+                        <li><a href="../../blog.html">技术文章</a></li>
+                        <li aria-current="page">The Lights Still Turn On at Summer Time: Why Smart Lighting Schedules Drift Every Season</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="post-layout">
+                    <div class="post-main">
+                        <div class="post-header">
+                            <h1>The Lights Still Turn On at Summer Time: Why Smart Lighting Schedules Drift Every Season</h1>
+                            <div class="post-meta">
+                                <span>&#128197; 2026年12月2日</span>
+                                <span>&#9998; 耐利普科技</span>
+                                <span>&#128196; 技术文章</span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            
+                            <p>A customer sent me a photo last week. His entryway, shot from the door, mostly dark, one shoe visible. The message underneath: &quot;the light got lazy.&quot;</p>
+<p>It hadn&#39;t. He set that light to come on at 18:30 back in June, when the sun was still up at that hour and the lamp came on just as things dimmed. Last week he got home at a quarter past five, the sky already grey, and stood in a dark hallway waiting for a lamp still an hour and a bit from its appointment.</p>
+<p>The lamp wasn&#39;t lazy. The schedule was.</p>
+<h2>A fixed clock time is a photograph of one day</h2>
+<p><code>18:30</code> is not a description of the evening. It&#39;s a snapshot of one specific evening, taken on the day you set it, replayed forever regardless of what the sky does.</p>
+<p>Sunset moves, and not by a correction you can ignore. Summer sunset around 19:30 and winter sunset around 17:00 is a normal spread — illustrative, varies by region, but the direction is always the same. Hard-code a clock time and you&#39;ve picked one day of the year and decided the rest should behave like it.</p>
+<p>The failure is asymmetric, which is why people don&#39;t notice for months. Set the time in summer and autumn arrives as a slow, invisible drift. Nothing beeps, nothing errors; the automation reports success every evening at 18:30 because it did exactly what it was told. The only signal is human: someone walks into a dark room and feels annoyed. And the same schedule that feels late in December feels early in March, when the lamp snaps on in full daylight.</p>
+<h2>Layer one: let the sun be the clock</h2>
+<p>The fix is to describe the evening the way a human would — &quot;when it starts getting dark&quot; — and let the system convert, because the conversion depends on where you are and what day it is.</p>
+<table>
+<thead>
+<tr>
+<th>Approach</th>
+<th>What you actually write</th>
+<th>Behaviour across the year</th>
+<th>Main failure mode</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fixed clock</td>
+<td><code>18:30</code> every day</td>
+<td>Constant clock time, drifting light level. Late all winter, early all spring.</td>
+<td>Ignores the season entirely</td>
+</tr>
+<tr>
+<td>Sunset offset</td>
+<td><code>30 or 45 minutes before sunset</code></td>
+<td>Tracks the season, holds a consistent relationship to dusk</td>
+<td>Follows the sun&#39;s clock, not yours; wrong on heavy overcast</td>
+</tr>
+<tr>
+<td>Sun elevation</td>
+<td><code>sun below -4°</code></td>
+<td>Tracks the season <em>and</em> the light level at your position</td>
+<td>Sensitive to wrong coordinates, timezone, or location</td>
+</tr>
+</tbody></table>
+<p>Sun elevation is the interesting one, because it&#39;s expressed in the language of light rather than time:</p>
+<ul>
+<li><strong>Civil twilight: 0° to -6°.</strong> Sun below the horizon, still enough scattered light to be outdoors. Most &quot;it&#39;s getting dark&quot; decisions live here.</li>
+<li><strong>Nautical twilight: -6° to -12°.</strong> Horizon faintly visible at sea, streetlights on. Too dark for indoor triggers.</li>
+<li><strong>Astronomical twilight: -12° to -18°.</strong> Essentially full dark. Useful for security lighting, not a hallway.</li>
+</ul>
+<p>Home Assistant&#39;s own documentation uses <code>-4°</code> as its worked example for &quot;the sun is setting, do the evening thing.&quot; That sits inside civil twilight and matches &quot;it&#39;s dimming now&quot; better than 0°, because 0° is sunset, and at sunset it&#39;s often still bright enough that turning on the entryway lamp looks silly.</p>
+<p>The catch with sun-based triggers is that they are computed, not observed. Latitude, longitude, date, and timezone go in, and the math comes out. Get any of those wrong and the answer is wrong in a way that looks like a bug in the lamp. A home pointed at the wrong city — a common leftover from setup — computes a sunset that is minutes or hours off, and every downstream automation inherits the error silently. Check location and timezone before debugging the automation. It&#39;s boring and it&#39;s usually the answer.</p>
+<h2>Layer two: lux is a witness, not a judge</h2>
+<p>So you reach for a light sensor: if the problem is &quot;the room is too dark,&quot; measure the room. Except lux is a worse decision input than it looks, and the failure modes are physical rather than logical.</p>
+<p><strong>Overcast and rain.</strong> A dark storm afternoon reads like dusk, and the lamp turns on at two in the afternoon: technically correct, practically absurd.</p>
+<p><strong>Dust.</strong> Sensors sit near ceilings and collect it. The reading creeps down over months until someone finally wipes the lens.</p>
+<p><strong>Placement lies.</strong> A sensor taped to a window measures the weather outside, not the room you&#39;re in. &quot;The room is dark&quot; and &quot;the sensor reads dark&quot; are different claims.</p>
+<p><strong>The strobe.</strong> If the sensor sees the lamp it controls, you&#39;ve built a loop: lamp off → reads dark → lamp on → reads bright → lamp off. You get a flicker.</p>
+<p>The fix is not &quot;don&#39;t use lux.&quot; It&#39;s to demote it. Sunset is the <strong>primary trigger</strong> — deterministic, identical for everyone in your city, indifferent to dust — and lux is only a <strong>correction</strong> that can veto or confirm. Then add a wide hysteresis band so the system can&#39;t chatter: on below one value, off only above a clearly higher value, with a gap normal fluctuation can&#39;t cross twice.</p>
+<p>Values are local, so treat these as illustrations of shape, not settings to copy. A commonly deployed pattern is 150 lux to turn on and 600 lux to turn off — a case value from one installation, not a standard; the off threshold sits far above the on threshold, and the gap is the point. Some sensors expose on/off steps as small integers instead of lux; 15 on and 25 off is the same idea as control-module steps, not lux. If your device reports steps, tune in steps. Mixing the two units is how a lamp ends up turning on at noon.</p>
+<p>And mount the sensor where it cannot see the fixture. Around a corner, facing a wall, above the doorframe on the opposite side. No amount of hysteresis fully saves you from a sensor staring at its own light.</p>
+<h2>Layer three: two signals, one decision</h2>
+<p>The configuration that holds up is a negotiation, not a single rule. Sun elevation or sunset answers &quot;is it evening yet.&quot; Lux answers &quot;is it dark in here.&quot; Neither acts alone: the sun sets the window of possibility, lux decides inside it, and outside that window lux is ignored entirely — which kills the two-in-the-afternoon problem outright.</p>
+<p>Then make the transition human. A lamp going from zero to full in one frame reads as an alarm, especially at dusk when your eyes are still adapted to daylight. A <strong>2–3 second transition</strong> is enough to feel like dimming rather than switching. Staging brightness helps more: something like 30% at dusk rising to 80% as evening closes in gives the room a slope instead of a step. Colour temperature can follow the same slope — 4000K as the sun goes down, drifting to 2700K as night settles — so the light doesn&#39;t feel clinical at nine in the evening.</p>
+<h2>The clock for people, the sun for lights</h2>
+<p>Here&#39;s the rule I give people now.</p>
+<p><strong>The clock is for lights that follow people. The sun is for lights that follow the sky.</strong></p>
+<p>Lights that follow people: the bedtime dim-down, the weekday wake-up light, everything off at 23:30. These belong to the clock, because they&#39;re tied to <em>your</em> schedule, and your schedule doesn&#39;t care when the sun sets. Move the wake-up light to sunrise in December and you&#39;re waking people in the dark.</p>
+<p>Lights that follow the sky: the entryway, the yard, the hallway, the porch. Nobody sets those by intention. They exist because the space stopped being usable, and it stops being usable when the light goes, not when a number on a phone says so. Sun elevation or a sunset offset, lux as a sanity check, wide hysteresis band.</p>
+<p>The entryway light in that photo now runs on a sun-elevation trigger, with the lux sensor demoted to a veto and mounted where it can&#39;t see the fixture. It comes on when the hallway actually gets dim — early in December, late in June — and nobody has mentioned it since.</p>
+<p>That&#39;s the whole trick. The lamp was never lazy. It was just keeping summer hours in December.</p>
+
+                        </div>
+                    </div>
+                    <aside class="post-sidebar">
+                        <div class="sidebar-widget">
+                            <h3>相关文章</h3>
+                            <ul id="related-posts">
+                                <li><a href="../../blog.html">浏览所有文章</a></li>
+                            </ul>
+                        </div>
+                        <div class="sidebar-widget">
+                            <h3>联系我们</h3>
+                            <p style="font-size:0.9rem;color:var(--gray-2);">需要技术支持或产品咨询？</p>
+                            <p style="margin-top:12px;"><a href="tel:13825496855" class="btn btn-outline">&#128222; 138-2549-6855</a></p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">💡</span>
+                        <div class="logo-text">
+                            <span class="logo-en">NEXLAMP</span>
+                            <span class="logo-cn">耐利普科技</span>
+                        </div>
+                    </div>
+                    <p>专注智能照明与LED驱动电源解决方案</p>
+                </div>
+                <div class="footer-contact">
+                    <h3>联系我们</h3>
+                    <p>电话：<a href="tel:13825496855">138-2549-6855</a></p>
+                    <p>网址：<a href="https://www.nexlamp.com">www.nexlamp.com</a></p>
+                </div>
+                <div class="footer-nav">
+                    <h3>快速导航</h3>
+                    <ul>
+                        <li><a href="../../index.html">首页</a></li>
+                        <li><a href="../../products.html">产品中心</a></li>
+                        <li><a href="../../blog.html">技术文章</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 耐利普科技有限公司 Nexlamp Technology Co., Ltd. 保留所有权利。</p>
+                <p>域名：www.nexlamp.com | 电话：13825496855</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../main.js"></script>
+</body>
+</html>

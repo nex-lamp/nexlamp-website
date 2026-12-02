@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="60%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f38"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16263f" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-60%" width="180%" height="220%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="540" fill="url(#bg)"/>
+  <rect width="900" height="540" fill="url(#grid)" opacity="0.55"/>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="22" width="820" height="40" rx="8" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+  <circle cx="62" cy="42" r="4.5" fill="#4fd1c5" opacity="0.8"/>
+  <circle cx="79" cy="42" r="4.5" fill="#f6ad55" opacity="0.65"/>
+  <circle cx="96" cy="42" r="4.5" fill="#5a7fa5" opacity="0.8"/>
+  <text x="116" y="47" fill="#7f9bbb" font-family="Consolas, Microsoft YaHei, monospace" font-size="15">schedule-drift / clock-vs-sun</text>
+  <text x="838" y="47" text-anchor="end" fill="#3d5570" font-family="Consolas, monospace" font-size="15">rule of thumb</text>
+
+  <rect x="40" y="82" width="4" height="30" rx="2" fill="#4fd1c5"/>
+  <text x="56" y="106" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="bold">钟点管人，太阳管灯</text>
+  <text x="56" y="130" fill="#7f9bbb" font-family="Microsoft YaHei, sans-serif" font-size="14">别一刀切：先看这盏灯跟的是作息，还是跟的是天色</text>
+
+  <!-- 左卡：钟点 -->
+  <g filter="url(#soft)">
+    <rect x="40" y="152" width="398" height="330" rx="10" fill="#0d1f38" stroke="#5a4630" stroke-width="1.4"/>
+  </g>
+  <rect x="40" y="152" width="398" height="5" rx="2" fill="#f6ad55"/>
+  <text x="62" y="188" fill="#f6ad55" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">跟“人”走的灯 → 用固定钟点</text>
+  <text x="62" y="216" fill="#7f9bbb" font-family="Microsoft YaHei, sans-serif" font-size="13">这些跟作息，跟太阳几点落没关系</text>
+
+  <rect x="62" y="234" width="354" height="46" rx="7" fill="#152a3f" stroke="#3a5068" stroke-width="1"/>
+  <text x="80" y="263" fill="#d6e0ea" font-family="Microsoft YaHei, sans-serif" font-size="15">睡前渐暗 · 工作日起床灯</text>
+  <rect x="62" y="290" width="354" height="46" rx="7" fill="#152a3f" stroke="#3a5068" stroke-width="1"/>
+  <text x="80" y="319" fill="#d6e0ea" font-family="Microsoft YaHei, sans-serif" font-size="15">23:30 全屋关灯</text>
+  <rect x="62" y="346" width="354" height="46" rx="7" fill="#152a3f" stroke="#3a5068" stroke-width="1"/>
+  <text x="80" y="375" fill="#d6e0ea" font-family="Microsoft YaHei, sans-serif" font-size="15">固定时间到点该亮就亮</text>
+
+  <text x="62" y="428" fill="#f6ad55" font-family="Microsoft YaHei, sans-serif" font-size="15">关键词：按点执行</text>
+  <text x="62" y="456" fill="#6b8098" font-family="Microsoft YaHei, sans-serif" font-size="12">保留夏令时/时区设置也无妨</text>
+
+  <!-- 右卡：太阳 -->
+  <g filter="url(#soft)">
+    <rect x="462" y="152" width="398" height="330" rx="10" fill="#0d1f38" stroke="#24506a" stroke-width="1.4"/>
+  </g>
+  <rect x="462" y="152" width="398" height="5" rx="2" fill="#4fd1c5" filter="url(#glow)"/>
+  <text x="484" y="188" fill="#4fd1c5" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold">跟“天”走的灯 → 用太阳</text>
+  <text x="484" y="216" fill="#7f9bbb" font-family="Microsoft YaHei, sans-serif" font-size="13">因为那块地方看不见了，不是你想开才开</text>
+
+  <rect x="484" y="234" width="354" height="46" rx="7" fill="#12333a" stroke="#2c6b63" stroke-width="1"/>
+  <text x="502" y="263" fill="#c8f5ea" font-family="Microsoft YaHei, sans-serif" font-size="15">玄关 · 庭院 · 走廊 · 门头</text>
+  <rect x="484" y="290" width="354" height="46" rx="7" fill="#12333a" stroke="#2c6b63" stroke-width="1"/>
+  <text x="502" y="319" fill="#c8f5ea" font-family="Microsoft YaHei, sans-serif" font-size="15">日落触发 或 太阳高度角 -4°</text>
+  <rect x="484" y="346" width="354" height="46" rx="7" fill="#12333a" stroke="#2c6b63" stroke-width="1"/>
+  <text x="502" y="375" fill="#c8f5ea" font-family="Microsoft YaHei, sans-serif" font-size="15">黄昏30% → 入夜80% 分档渐变</text>
+
+  <text x="484" y="428" fill="#4fd1c5" font-family="Microsoft YaHei, sans-serif" font-size="15">关键词：看天色</text>
+  <text x="484" y="456" fill="#6b8098" font-family="Microsoft YaHei, sans-serif" font-size="12">经纬度与地点要设对，否则日落算错</text>
+
+  <!-- 底部一句话 -->
+  <text x="450" y="516" text-anchor="middle" fill="#8fa8c0" font-family="Microsoft YaHei, sans-serif" font-size="14">今晚先挑一盏玄关灯改成日落触发，观察一周再推广</text>
+</svg>

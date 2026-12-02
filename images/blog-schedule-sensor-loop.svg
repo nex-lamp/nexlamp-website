@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="60%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f38"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#16263f" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-60%" width="180%" height="220%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrowBad" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#fc8181"/>
+    </marker>
+    <marker id="arrowGood" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4fd1c5"/>
+    </marker>
+  </defs>
+  <rect width="900" height="540" fill="url(#bg)"/>
+  <rect width="900" height="540" fill="url(#grid)" opacity="0.55"/>
+
+  <g filter="url(#soft)">
+    <rect x="40" y="22" width="820" height="40" rx="8" fill="#0d1f38" stroke="#1e3a5f" stroke-width="1"/>
+  </g>
+  <circle cx="62" cy="42" r="4.5" fill="#4fd1c5" opacity="0.8"/>
+  <circle cx="79" cy="42" r="4.5" fill="#f6ad55" opacity="0.65"/>
+  <circle cx="96" cy="42" r="4.5" fill="#5a7fa5" opacity="0.8"/>
+  <text x="116" y="47" fill="#7f9bbb" font-family="Consolas, Microsoft YaHei, monospace" font-size="15">schedule-drift / sensor-loop</text>
+  <text x="838" y="47" text-anchor="end" fill="#3d5570" font-family="Consolas, monospace" font-size="15">2 patterns</text>
+
+  <rect x="40" y="82" width="4" height="30" rx="2" fill="#fc8181"/>
+  <text x="56" y="106" fill="#e2e8f0" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="bold">光感别让灯“照”到自己</text>
+  <text x="56" y="130" fill="#7f9bbb" font-family="Microsoft YaHei, sans-serif" font-size="14">同一个传感器，装错位置就成了自反馈频闪，装对了只是修正信号</text>
+
+  <!-- 左：错误自反馈环 -->
+  <g filter="url(#soft)">
+    <rect x="40" y="152" width="398" height="330" rx="10" fill="#0d1f38" stroke="#6b3540" stroke-width="1.4"/>
+  </g>
+  <rect x="40" y="152" width="398" height="5" rx="2" fill="#fc8181"/>
+  <text x="62" y="188" fill="#fc8181" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="bold">错误：传感器看得见自己的灯</text>
+
+  <rect x="70" y="210" width="130" height="48" rx="7" fill="#152a3f" stroke="#3a5068" stroke-width="1"/>
+  <text x="135" y="240" text-anchor="middle" fill="#d6e0ea" font-family="Microsoft YaHei, sans-serif" font-size="15">读到暗 → 开灯</text>
+  <rect x="278" y="210" width="130" height="48" rx="7" fill="#152a3f" stroke="#3a5068" stroke-width="1"/>
+  <text x="343" y="240" text-anchor="middle" fill="#d6e0ea" font-family="Microsoft YaHei, sans-serif" font-size="15">读到亮 → 关灯</text>
+
+  <line x1="202" y1="228" x2="274" y2="228" stroke="#fc8181" stroke-width="2" marker-end="url(#arrowBad)"/>
+  <line x1="343" y1="260" x2="343" y2="300" stroke="#fc8181" stroke-width="2"/>
+  <line x1="343" y1="300" x2="135" y2="300" stroke="#fc8181" stroke-width="2"/>
+  <line x1="135" y1="300" x2="135" y2="260" stroke="#fc8181" stroke-width="2" marker-end="url(#arrowBad)"/>
+  <text x="239" y="294" text-anchor="middle" fill="#fc8181" font-family="Microsoft YaHei, sans-serif" font-size="12">灯亮改变读数</text>
+
+  <text x="62" y="345" fill="#9fb4cc" font-family="Microsoft YaHei, sans-serif" font-size="14">几秒钟一轮，灯反复开合</text>
+  <text x="62" y="372" fill="#fc8181" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="bold" filter="url(#glow)">开 → 关 → 开 → 关</text>
+  <text x="62" y="410" fill="#7f9bbb" font-family="Microsoft YaHei, sans-serif" font-size="13">用户看到的就是“灯在频闪”</text>
+  <text x="62" y="452" fill="#6b8098" font-family="Microsoft YaHei, sans-serif" font-size="12">装的时候让它背对灯，或错开视野</text>
+
+  <!-- 右：正确双信号 -->
+  <g filter="url(#soft)">
+    <rect x="462" y="152" width="398" height="330" rx="10" fill="#0d1f38" stroke="#24506a" stroke-width="1.4"/>
+  </g>
+  <rect x="462" y="152" width="398" height="5" rx="2" fill="#4fd1c5"/>
+  <text x="484" y="188" fill="#4fd1c5" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="bold">正确：日落主触发，照度做修正</text>
+
+  <rect x="492" y="208" width="150" height="46" rx="7" fill="#12333a" stroke="#2c6b63" stroke-width="1"/>
+  <text x="567" y="236" text-anchor="middle" fill="#8ff0e0" font-family="Microsoft YaHei, sans-serif" font-size="14">日落（主信号）</text>
+  <rect x="680" y="208" width="150" height="46" rx="7" fill="#12333a" stroke="#2c6b63" stroke-width="1"/>
+  <text x="755" y="236" text-anchor="middle" fill="#8ff0e0" font-family="Microsoft YaHei, sans-serif" font-size="14">照度（修正信号）</text>
+
+  <line x1="567" y1="256" x2="567" y2="292" stroke="#4fd1c5" stroke-width="2"/>
+  <line x1="755" y1="256" x2="755" y2="292" stroke="#4fd1c5" stroke-width="2"/>
+  <rect x="540" y="292" width="210" height="46" rx="7" fill="#153a40" stroke="#4fd1c5" stroke-width="1.4"/>
+  <text x="645" y="321" text-anchor="middle" fill="#d8fff5" font-family="Microsoft YaHei, sans-serif" font-size="15">两信号协商 → 输出</text>
+  <line x1="645" y1="338" x2="645" y2="368" stroke="#4fd1c5" stroke-width="2" marker-end="url(#arrowGood)"/>
+
+  <text x="484" y="392" fill="#9fb4cc" font-family="Microsoft YaHei, sans-serif" font-size="13">已过日落且暗 → 全亮</text>
+  <text x="484" y="416" fill="#9fb4cc" font-family="Microsoft YaHei, sans-serif" font-size="13">阴天未日落 → 只开中等亮度</text>
+  <text x="484" y="440" fill="#9fb4cc" font-family="Microsoft YaHei, sans-serif" font-size="13">两个阈值之间留一大段回差</text>
+  <text x="484" y="466" fill="#6b8098" font-family="Microsoft YaHei, sans-serif" font-size="12">亮度2-3秒渐变，别硬切</text>
+</svg>

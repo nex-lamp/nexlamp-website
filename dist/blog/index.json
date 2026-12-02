@@ -2,7 +2,7 @@
   {
     "title": "未命名文章",
     "slug": "未命名文章",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "category": "技术文章",
     "description": "耐利普科技技术文章",
     "cover": "",
@@ -11,7 +11,7 @@
   {
     "title": "未命名文章",
     "slug": "未命名文章",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "category": "技术文章",
     "description": "耐利普科技技术文章",
     "cover": "",
@@ -20,7 +20,241 @@
   {
     "title": "未命名文章",
     "slug": "未命名文章",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "天黑早了，灯却还按夏天的点开——智能照明定时为什么“集体迟到”",
+    "slug": "smart-lighting-seasonal-schedule-drift-2026",
+    "date": "2026-12-02",
+    "category": "智能照明",
+    "description": "智能灯为什么一到冬天就“集体迟到”？拆开固定钟点与日出日落触发的本质差别、暮光带与太阳高度角、经纬度时区设错导致的日落算错、光感误触发与自反馈频闪，再给三层解法：换触发方式、光感只做修正、双信号协商加渐变，并说清哪类灯反而该留固定钟点。经验值均标注非国标。",
+    "cover": "images/blog-seasonal-schedule-drift-cover.png",
+    "excerpt": "客户发消息说：去年夏天设的18:30开灯，那会儿还嫌太早，今年冬天到家屋里黑着，灯非要等到18:30才亮。不是灯坏，也不是断网，是“固定钟点”这种触发方式本身不跟着季节走。"
+  },
+  {
+    "title": "Why Your Smart Lights Die When the Cloud Goes Down: Lessons from Midea's 4-Day Outage",
+    "slug": "why-your-smart-lights-die-when-the-cloud-goes-down-lessons-from-mideas-4-day-out",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "Midea's 4-day cloud outage in June 2026 left 100k+ smart home users without control. Here's what smart lighting buyers need to know about cloud dependency vs local mesh control.",
+    "cover": "",
+    "excerpt": "Midea's 4-day cloud outage in June 2026 left 100k+ smart home users without control. Here's what smart lighting buyers need to know about cloud dependency vs local mesh control."
+  },
+  {
+    "title": "未命名文章",
+    "slug": "未命名文章",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "Human-Centric Lighting: Why Your Smart Lights Need to 'Tell Time'",
+    "slug": "human-centric-lighting-why-your-smart-lights-need-to-tell-time",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "Two Major Incidents in July: CCC Mandate + Zoo LED Fire — How to Choose Safe LED Drivers",
+    "slug": "two-major-incidents-in-july-ccc-mandate-zoo-led-fire-how-to-choose-safe-led-driv",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "China mandates CCC certification for online lighting sales from Dec 2026, while a zoo LED fire exposed driver safety risks. Here's what to check when selecting LED drivers.",
+    "cover": "",
+    "excerpt": "China mandates CCC certification for online lighting sales from Dec 2026, while a zoo LED fire exposed driver safety risks. Here's what to check when selecting LED drivers."
+  },
+  {
+    "title": "未命名文章",
+    "slug": "未命名文章",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "未命名文章",
+    "slug": "未命名文章",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "Matter over Thread Bulbs in 2026: 5 Tested from $8 IKEA to $500 Nanoleaf Skylight",
+    "slug": "matter-over-thread-bulbs-in-2026-5-tested-from-8-ikea-to-500-nanoleaf-skylight",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "After testing 5 Matter-over-Thread bulbs side by side for 30 days, here's what actually matters — and where Thread falls short of the marketing claims.",
+    "cover": "",
+    "excerpt": "After testing 5 Matter-over-Thread bulbs side by side for 30 days, here's what actually matters — and where Thread falls short of the marketing claims."
+  },
+  {
+    "title": "GB/T 33721-2026 + GB/T 32481-2026 Take Effect November 1 — Will Your LED Driver Pass?",
+    "slug": "gbt-33721-2026-gbt-32481-2026-take-effect-november-1-will-your-led-driver-pass",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "Two new Chinese LED national standards published on April 30, 2026 take effect on November 1. From an LED driver power supply perspective, we break down the 18 reliability test methods and 5 direct impacts on driver BOM, plus the factory compliance checklist for the 60-day window.",
+    "cover": "",
+    "excerpt": "Two new Chinese LED national standards published on April 30, 2026 take effect on November 1. From an LED driver power supply perspective, we break down the 18 reliability test methods and 5 direct impacts on driver BOM, plus the factory compliance checklist for the 60-day window."
+  },
+  {
+    "title": "LED Light Dead? Don't Buy a New Fixture Yet — It's Probably Just the Driver",
+    "slug": "led-light-dead-dont-buy-a-new-fixture-yet-its-probably-just-the-driver",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "Around 70% of 'dead' LED ceiling lights aren't burned-out LEDs — they're failed drivers. A 5-minute 3-step diagnosis can save you from a $95 'full replacement' scam that a $15 part would fix.",
+    "cover": "",
+    "excerpt": "Around 70% of 'dead' LED ceiling lights aren't burned-out LEDs — they're failed drivers. A 5-minute 3-step diagnosis can save you from a $95 'full replacement' scam that a $15 part would fix."
+  },
+  {
+    "title": "未命名文章",
+    "slug": "未命名文章",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "A ¥423 Floor Lamp vs a ¥5,699 One: What the Extra Money Actually Buys",
+    "slug": "a-423-floor-lamp-vs-a-5699-one-what-the-extra-money-actually-buys",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "A Shanghai Consumer Council test of 20 floor lamps found the cheapest and most expensive models equally good on the numbers that matter for eyes. After 20 years in luminaire manufacturing, here is where the price difference really lives."
+  },
+  {
+    "title": "Why Your LED Strip Falls Off Every Winter (And Why It's Not the Glue's Fault)",
+    "slug": "why-your-led-strip-falls-off-every-winter-and-why-its-not-the-glues-fault",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "Your New LED Lamp Buzzes - and It's Almost Never the LED",
+    "slug": "your-new-led-lamp-buzzes-and-its-almost-never-the-led",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "未命名文章",
+    "slug": "未命名文章",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "未命名文章",
+    "slug": "未命名文章",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "未命名文章",
+    "slug": "未命名文章",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "耐利普科技技术文章",
+    "cover": "",
+    "excerpt": "耐利普科技技术文章"
+  },
+  {
+    "title": "220V vs 12V LED Strip Lights: The Real Difference Isn't Voltage, It's Three Hidden Costs",
+    "slug": "220v-vs-12v-led-strip-lights-the-real-difference-isnt-voltage-its-three-hidden-c",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "A factory insider explains why high-voltage LED strips fail differently: 100Hz flicker, per-meter joints that cause section failures, and live-mains safety boundaries — plus a three-tier selection rule.",
+    "cover": "",
+    "excerpt": "A factory insider explains why high-voltage LED strips fail differently: 100Hz flicker, per-meter joints that cause section failures, and live-mains safety boundaries — plus a three-tier selection rule."
+  },
+  {
+    "title": "The Lights Are Installed, the Automations Aren't Working: Debugging Mijia's Silent Failures",
+    "slug": "the-lights-are-installed-the-automations-arent-working-debugging-mijias-silent-f",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "A field guide to Mijia (Mi Home) automation failures: the speaker-probe trick that halves your fault range in one shot, event triggers versus state conditions, stale device records, and the six features that quietly force your rule back into the cloud.",
+    "cover": "",
+    "excerpt": "A field guide to Mijia (Mi Home) automation failures: the speaker-probe trick that halves your fault range in one shot, event triggers versus state conditions, stale device records, and the six features that quietly force your rule back into the cloud."
+  },
+  {
+    "title": "The ¥2,000 Skylight vs the ¥800 One: The Blue Isn't What You're Paying For",
+    "slug": "the-2000-skylight-vs-the-800-one-the-blue-isnt-what-youre-paying-for",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "A field guide to fake skylight panels: why a ¥2,000 unit and an ¥800 one fail the same way when installed wrong, what Rayleigh scattering actually buys you, the four structural mistakes, and the four questions to ask before ordering.",
+    "cover": "",
+    "excerpt": "A field guide to fake skylight panels: why a ¥2,000 unit and an ¥800 one fail the same way when installed wrong, what Rayleigh scattering actually buys you, the four structural mistakes, and the four questions to ask before ordering."
+  },
+  {
+    "title": "The Light Turns On By Itself: A Field Guide to Automation Conflicts",
+    "slug": "the-light-turns-on-by-itself-a-field-guide-to-automation-conflicts",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "A light that switches back on seconds after you turn it off is rarely a failing bulb. Here's how to read execution logs, spot false sensor triggers, and give manual-off the highest priority.",
+    "cover": "",
+    "excerpt": "A light that switches back on seconds after you turn it off is rarely a failing bulb. Here's how to read execution logs, spot false sensor triggers, and give manual-off the highest priority."
+  },
+  {
+    "title": "Why Every Light Turns On After a Power Outage, and How to Stop It",
+    "slug": "why-every-light-turns-on-after-a-power-outage-and-how-to-stop-it",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "Power returns and the house lights up. The lamp is not broken — nobody set its power-on behavior. Boot order, three modes, per-room rules, one test.",
+    "cover": "",
+    "excerpt": "Power returns and the house lights up. The lamp is not broken — nobody set its power-on behavior. Boot order, three modes, per-room rules, one test."
+  },
+  {
+    "title": "Retrofit Dimming Without Touching the Ceiling: Read the Driver First",
+    "slug": "retrofit-dimming-without-touching-the-ceiling-read-the-driver-first",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "Why swapping a smart switch won't dim an old downlight, how three retrofit paths compare, what the driver protocol chain really needs, and the eight checks before handover.",
+    "cover": "",
+    "excerpt": "Why swapping a smart switch won't dim an old downlight, how three retrofit paths compare, what the driver protocol chain really needs, and the eight checks before handover."
+  },
+  {
+    "title": "The Plug-In Test Won't Catch These Lamp Safety Failures",
+    "slug": "the-plug-in-test-wont-catch-these-lamp-safety-failures",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "Inspection notices keep flagging the same construction, wiring and shock-protection faults in luminaires. A practical pre-installation check for DIYers and electrical hobbyists.",
+    "cover": "",
+    "excerpt": "Inspection notices keep flagging the same construction, wiring and shock-protection faults in luminaires. A practical pre-installation check for DIYers and electrical hobbyists."
+  },
+  {
+    "title": "The Lights Still Turn On at Summer Time: Why Smart Lighting Schedules Drift Every Season",
+    "slug": "the-lights-still-turn-on-at-summer-time-why-smart-lighting-schedules-drift-every",
+    "date": "2026-12-02",
+    "category": "技术文章",
+    "description": "Why a smart lighting schedule written as a fixed clock time quietly breaks every autumn: the three layers of sun-driven triggers, why a lux sensor should never be the only condition, and the simple rule of the clock for people and the sun for lights.",
+    "cover": "",
+    "excerpt": "Why a smart lighting schedule written as a fixed clock time quietly breaks every autumn: the three layers of sun-driven triggers, why a lux sensor should never be the only condition, and the simple rule of the clock for people and the sun for lights."
+  },
+  {
+    "title": "未命名文章",
+    "slug": "未命名文章",
+    "date": "2026-12-02",
     "category": "技术文章",
     "description": "耐利普科技技术文章",
     "cover": "",
@@ -36,213 +270,6 @@
     "excerpt": "客户装完新家喊一声开灯，客厅亮卧室不亮，最后起身按了墙壁开关。我做灯具二十年，这种落差见得越来越多：标题里的“全屋”，指的不是你以为的那个意思。"
   },
   {
-    "title": "Why Your Smart Lights Die When the Cloud Goes Down: Lessons from Midea's 4-Day Outage",
-    "slug": "why-your-smart-lights-die-when-the-cloud-goes-down-lessons-from-mideas-4-day-out",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "Midea's 4-day cloud outage in June 2026 left 100k+ smart home users without control. Here's what smart lighting buyers need to know about cloud dependency vs local mesh control.",
-    "cover": "",
-    "excerpt": "Midea's 4-day cloud outage in June 2026 left 100k+ smart home users without control. Here's what smart lighting buyers need to know about cloud dependency vs local mesh control."
-  },
-  {
-    "title": "未命名文章",
-    "slug": "未命名文章",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "Human-Centric Lighting: Why Your Smart Lights Need to 'Tell Time'",
-    "slug": "human-centric-lighting-why-your-smart-lights-need-to-tell-time",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "Two Major Incidents in July: CCC Mandate + Zoo LED Fire — How to Choose Safe LED Drivers",
-    "slug": "two-major-incidents-in-july-ccc-mandate-zoo-led-fire-how-to-choose-safe-led-driv",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "China mandates CCC certification for online lighting sales from Dec 2026, while a zoo LED fire exposed driver safety risks. Here's what to check when selecting LED drivers.",
-    "cover": "",
-    "excerpt": "China mandates CCC certification for online lighting sales from Dec 2026, while a zoo LED fire exposed driver safety risks. Here's what to check when selecting LED drivers."
-  },
-  {
-    "title": "未命名文章",
-    "slug": "未命名文章",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "未命名文章",
-    "slug": "未命名文章",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "Matter over Thread Bulbs in 2026: 5 Tested from $8 IKEA to $500 Nanoleaf Skylight",
-    "slug": "matter-over-thread-bulbs-in-2026-5-tested-from-8-ikea-to-500-nanoleaf-skylight",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "After testing 5 Matter-over-Thread bulbs side by side for 30 days, here's what actually matters — and where Thread falls short of the marketing claims.",
-    "cover": "",
-    "excerpt": "After testing 5 Matter-over-Thread bulbs side by side for 30 days, here's what actually matters — and where Thread falls short of the marketing claims."
-  },
-  {
-    "title": "GB/T 33721-2026 + GB/T 32481-2026 Take Effect November 1 — Will Your LED Driver Pass?",
-    "slug": "gbt-33721-2026-gbt-32481-2026-take-effect-november-1-will-your-led-driver-pass",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "Two new Chinese LED national standards published on April 30, 2026 take effect on November 1. From an LED driver power supply perspective, we break down the 18 reliability test methods and 5 direct impacts on driver BOM, plus the factory compliance checklist for the 60-day window.",
-    "cover": "",
-    "excerpt": "Two new Chinese LED national standards published on April 30, 2026 take effect on November 1. From an LED driver power supply perspective, we break down the 18 reliability test methods and 5 direct impacts on driver BOM, plus the factory compliance checklist for the 60-day window."
-  },
-  {
-    "title": "LED Light Dead? Don't Buy a New Fixture Yet — It's Probably Just the Driver",
-    "slug": "led-light-dead-dont-buy-a-new-fixture-yet-its-probably-just-the-driver",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "Around 70% of 'dead' LED ceiling lights aren't burned-out LEDs — they're failed drivers. A 5-minute 3-step diagnosis can save you from a $95 'full replacement' scam that a $15 part would fix.",
-    "cover": "",
-    "excerpt": "Around 70% of 'dead' LED ceiling lights aren't burned-out LEDs — they're failed drivers. A 5-minute 3-step diagnosis can save you from a $95 'full replacement' scam that a $15 part would fix."
-  },
-  {
-    "title": "未命名文章",
-    "slug": "未命名文章",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "A ¥423 Floor Lamp vs a ¥5,699 One: What the Extra Money Actually Buys",
-    "slug": "a-423-floor-lamp-vs-a-5699-one-what-the-extra-money-actually-buys",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "A Shanghai Consumer Council test of 20 floor lamps found the cheapest and most expensive models equally good on the numbers that matter for eyes. After 20 years in luminaire manufacturing, here is where the price difference really lives."
-  },
-  {
-    "title": "Why Your LED Strip Falls Off Every Winter (And Why It's Not the Glue's Fault)",
-    "slug": "why-your-led-strip-falls-off-every-winter-and-why-its-not-the-glues-fault",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "Your New LED Lamp Buzzes - and It's Almost Never the LED",
-    "slug": "your-new-led-lamp-buzzes-and-its-almost-never-the-led",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "未命名文章",
-    "slug": "未命名文章",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "未命名文章",
-    "slug": "未命名文章",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "未命名文章",
-    "slug": "未命名文章",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
-  },
-  {
-    "title": "220V vs 12V LED Strip Lights: The Real Difference Isn't Voltage, It's Three Hidden Costs",
-    "slug": "220v-vs-12v-led-strip-lights-the-real-difference-isnt-voltage-its-three-hidden-c",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "A factory insider explains why high-voltage LED strips fail differently: 100Hz flicker, per-meter joints that cause section failures, and live-mains safety boundaries — plus a three-tier selection rule.",
-    "cover": "",
-    "excerpt": "A factory insider explains why high-voltage LED strips fail differently: 100Hz flicker, per-meter joints that cause section failures, and live-mains safety boundaries — plus a three-tier selection rule."
-  },
-  {
-    "title": "The Lights Are Installed, the Automations Aren't Working: Debugging Mijia's Silent Failures",
-    "slug": "the-lights-are-installed-the-automations-arent-working-debugging-mijias-silent-f",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "A field guide to Mijia (Mi Home) automation failures: the speaker-probe trick that halves your fault range in one shot, event triggers versus state conditions, stale device records, and the six features that quietly force your rule back into the cloud.",
-    "cover": "",
-    "excerpt": "A field guide to Mijia (Mi Home) automation failures: the speaker-probe trick that halves your fault range in one shot, event triggers versus state conditions, stale device records, and the six features that quietly force your rule back into the cloud."
-  },
-  {
-    "title": "The ¥2,000 Skylight vs the ¥800 One: The Blue Isn't What You're Paying For",
-    "slug": "the-2000-skylight-vs-the-800-one-the-blue-isnt-what-youre-paying-for",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "A field guide to fake skylight panels: why a ¥2,000 unit and an ¥800 one fail the same way when installed wrong, what Rayleigh scattering actually buys you, the four structural mistakes, and the four questions to ask before ordering.",
-    "cover": "",
-    "excerpt": "A field guide to fake skylight panels: why a ¥2,000 unit and an ¥800 one fail the same way when installed wrong, what Rayleigh scattering actually buys you, the four structural mistakes, and the four questions to ask before ordering."
-  },
-  {
-    "title": "The Light Turns On By Itself: A Field Guide to Automation Conflicts",
-    "slug": "the-light-turns-on-by-itself-a-field-guide-to-automation-conflicts",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "A light that switches back on seconds after you turn it off is rarely a failing bulb. Here's how to read execution logs, spot false sensor triggers, and give manual-off the highest priority.",
-    "cover": "",
-    "excerpt": "A light that switches back on seconds after you turn it off is rarely a failing bulb. Here's how to read execution logs, spot false sensor triggers, and give manual-off the highest priority."
-  },
-  {
-    "title": "Why Every Light Turns On After a Power Outage, and How to Stop It",
-    "slug": "why-every-light-turns-on-after-a-power-outage-and-how-to-stop-it",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "Power returns and the house lights up. The lamp is not broken — nobody set its power-on behavior. Boot order, three modes, per-room rules, one test.",
-    "cover": "",
-    "excerpt": "Power returns and the house lights up. The lamp is not broken — nobody set its power-on behavior. Boot order, three modes, per-room rules, one test."
-  },
-  {
-    "title": "Retrofit Dimming Without Touching the Ceiling: Read the Driver First",
-    "slug": "retrofit-dimming-without-touching-the-ceiling-read-the-driver-first",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "Why swapping a smart switch won't dim an old downlight, how three retrofit paths compare, what the driver protocol chain really needs, and the eight checks before handover.",
-    "cover": "",
-    "excerpt": "Why swapping a smart switch won't dim an old downlight, how three retrofit paths compare, what the driver protocol chain really needs, and the eight checks before handover."
-  },
-  {
-    "title": "The Plug-In Test Won't Catch These Lamp Safety Failures",
-    "slug": "the-plug-in-test-wont-catch-these-lamp-safety-failures",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "Inspection notices keep flagging the same construction, wiring and shock-protection faults in luminaires. A practical pre-installation check for DIYers and electrical hobbyists.",
-    "cover": "",
-    "excerpt": "Inspection notices keep flagging the same construction, wiring and shock-protection faults in luminaires. A practical pre-installation check for DIYers and electrical hobbyists."
-  },
-  {
     "title": "Why Only the Living Room Light Connects to the App in 'Whole-Home' Smart Lighting Kits",
     "slug": "why-only-the-living-room-light-connects-to-the-app-in-whole-home-smart-lighting-",
     "date": "2026-12-01",
@@ -250,15 +277,6 @@
     "description": "A field guide to the whole-home smart lighting trap: what 'whole-home' actually means on a product listing, the three tiers of smart control, why manufacturers put the brains in the living room, four questions to ask before ordering, three fixes if you already bought wrong, and why light quality still matters more than app connectivity.",
     "cover": "",
     "excerpt": "A field guide to the whole-home smart lighting trap: what 'whole-home' actually means on a product listing, the three tiers of smart control, why manufacturers put the brains in the living room, four questions to ask before ordering, three fixes if you already bought wrong, and why light quality still matters more than app connectivity."
-  },
-  {
-    "title": "未命名文章",
-    "slug": "未命名文章",
-    "date": "2026-12-01",
-    "category": "技术文章",
-    "description": "耐利普科技技术文章",
-    "cover": "",
-    "excerpt": "耐利普科技技术文章"
   },
   {
     "title": "桌面灯全开了眼睛还是累？你缺的是那盏看不见的偏置光",
