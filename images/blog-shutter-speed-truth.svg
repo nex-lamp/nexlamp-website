@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1b3a5c" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <rect width="900" height="560" fill="url(#grid)"/>
+
+  <text x="450" y="48" text-anchor="middle" fill="#e8f2ff" font-family="monospace" font-size="26" font-weight="bold">快门越快，条纹越多？反直觉的真相</text>
+  <text x="450" y="76" text-anchor="middle" fill="#7fa8d0" font-family="monospace" font-size="14">SHUTTER SPEED vs BANDS · 100Hz 光源为例</text>
+
+  <!-- 波形背景条 -->
+  <text x="60" y="118" fill="#7fa8d0" font-family="monospace" font-size="13">灯的明暗周期：100Hz → 一个周期 10 毫秒</text>
+
+  <!-- 案例A: 1/1000 -->
+  <g>
+    <rect x="60" y="140" width="380" height="290" rx="10" fill="#0e2138" stroke="#c0564d" stroke-width="2"/>
+    <rect x="60" y="140" width="380" height="44" rx="10" fill="#c0564d" opacity="0.18"/>
+    <text x="80" y="168" fill="#ff8b7a" font-family="monospace" font-size="19" font-weight="bold">快门 1/1000 秒</text>
+    <text x="80" y="204" fill="#c9d8e8" font-family="monospace" font-size="13">每行只采到一小截</text>
+    <text x="80" y="224" fill="#c9d8e8" font-family="monospace" font-size="13">恰好撞上亮点或暗点</text>
+    <!-- 密集条纹 -->
+    <g>
+      <rect x="80" y="248" width="340" height="10" fill="#f6c453" opacity="0.8"/>
+      <rect x="80" y="260" width="340" height="6" fill="#3a5f86"/>
+      <rect x="80" y="268" width="340" height="10" fill="#f6c453" opacity="0.8"/>
+      <rect x="80" y="280" width="340" height="6" fill="#3a5f86"/>
+      <rect x="80" y="288" width="340" height="10" fill="#f6c453" opacity="0.8"/>
+      <rect x="80" y="300" width="340" height="6" fill="#3a5f86"/>
+      <rect x="80" y="308" width="340" height="10" fill="#f6c453" opacity="0.8"/>
+      <rect x="80" y="320" width="340" height="6" fill="#3a5f86"/>
+      <rect x="80" y="328" width="340" height="10" fill="#f6c453" opacity="0.8"/>
+      <rect x="80" y="340" width="340" height="6" fill="#3a5f86"/>
+      <rect x="80" y="348" width="340" height="10" fill="#f6c453" opacity="0.8"/>
+      <rect x="80" y="360" width="340" height="6" fill="#3a5f86"/>
+      <rect x="80" y="368" width="340" height="10" fill="#f6c453" opacity="0.8"/>
+    </g>
+    <text x="80" y="410" fill="#ff8b7a" font-family="monospace" font-size="15">结果：条纹又密又重</text>
+  </g>
+
+  <!-- 案例B: 1/50 -->
+  <g>
+    <rect x="460" y="140" width="380" height="290" rx="10" fill="#0e2138" stroke="#3fbf87" stroke-width="2"/>
+    <rect x="460" y="140" width="380" height="44" rx="10" fill="#3fbf87" opacity="0.16"/>
+    <text x="480" y="168" fill="#6fe0b0" font-family="monospace" font-size="19" font-weight="bold">快门 1/50 秒</text>
+    <text x="480" y="204" fill="#c9d8e8" font-family="monospace" font-size="13">正好收满两个完整周期</text>
+    <text x="480" y="224" fill="#c9d8e8" font-family="monospace" font-size="13">各行平均亮度接近</text>
+    <!-- 均匀 -->
+    <rect x="480" y="248" width="340" height="130" fill="#f0d9a8" opacity="0.88" rx="4"/>
+    <text x="480" y="410" fill="#6fe0b0" font-family="monospace" font-size="15">结果：条纹明显减弱</text>
+  </g>
+
+  <!-- 底部结论 -->
+  <rect x="60" y="452" width="780" height="62" rx="8" fill="#122a44" stroke="#2a5a86" stroke-width="1"/>
+  <text x="80" y="478" fill="#e8f2ff" font-family="monospace" font-size="15">💡 别盲目拉高快门/分辨率：国内常见灯光下，先试 25 帧或 50Hz 防闪烁选项</text>
+  <text x="80" y="500" fill="#7fa8d0" font-family="monospace" font-size="13">1/100 秒≈一个周期，1/50 秒≈两个周期（100Hz 案例值，非强制标准）</text>
+</svg>

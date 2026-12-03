@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1b3a5c" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4fd1c5"/>
+    </marker>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <rect width="900" height="600" fill="url(#grid)"/>
+
+  <text x="450" y="48" text-anchor="middle" fill="#e8f2ff" font-family="monospace" font-size="26" font-weight="bold">正确的频闪判断路径</text>
+  <text x="450" y="76" text-anchor="middle" fill="#7fa8d0" font-family="monospace" font-size="14">手机是发现线索的工具，不是判决书</text>
+
+  <!-- 第一步 -->
+  <text x="60" y="120" fill="#4fd1c5" font-family="monospace" font-size="17">① 手机拍：只做粗筛</text>
+  <rect x="60" y="134" width="780" height="92" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="82" y="162" fill="#c9d8e8" font-family="monospace" font-size="14">• 有条纹 → 只说明"相机拍到了"，不能直接判定伤眼</text>
+  <text x="82" y="186" fill="#c9d8e8" font-family="monospace" font-size="14">• 没条纹 → 也不代表安全，可能快门与灯刚好同步掩盖</text>
+  <text x="82" y="210" fill="#c9d8e8" font-family="monospace" font-size="14">• 把灯调到最暗再拍一次；切慢动作/不同手机再对照</text>
+
+  <path d="M450 228 L450 254" stroke="#4fd1c5" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- 第二步 -->
+  <text x="60" y="286" fill="#4fd1c5" font-family="monospace" font-size="17">② 看参数：波动深度 + 频率才是判据</text>
+  <rect x="60" y="300" width="780" height="112" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="82" y="328" fill="#c9d8e8" font-family="monospace" font-size="14">• IEEE 1789：用"频闪百分比"和低风险限值衡量</text>
+  <text x="82" y="352" fill="#c9d8e8" font-family="monospace" font-size="14">• 行业通行判据：SVM &lt; 0.4 且 PstLM &lt; 1.0 视为无明显频闪危害</text>
+  <text x="82" y="376" fill="#7fa8d0" font-family="monospace" font-size="13">（标注：行业通行判据，非我国强制国标；"无频闪"是宣传语，只有低风险）</text>
+  <text x="82" y="398" fill="#e8f2ff" font-family="monospace" font-size="14">• 敢把百分比印出来的品牌，反而更坦荡</text>
+
+  <path d="M450 414 L450 440" stroke="#4fd1c5" stroke-width="2" marker-end="url(#ar)"/>
+
+  <!-- 第三步 -->
+  <text x="60" y="472" fill="#4fd1c5" font-family="monospace" font-size="17">③ 别误伤：眼累不止频闪一个原因</text>
+  <rect x="60" y="486" width="780" height="78" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="82" y="514" fill="#c9d8e8" font-family="monospace" font-size="14">• 抬头刺眼 → 可能是眩光（发光面小、亮度集中）</text>
+  <text x="82" y="538" fill="#c9d8e8" font-family="monospace" font-size="14">• 桌面中间亮边角暗 → 是明暗反差，别全赖频闪</text>
+
+  <text x="450" y="586" text-anchor="middle" fill="#5f86ad" font-family="monospace" font-size="12">NEXLAMP · 做灯的人讲清楚 · 判断路径示意</text>
+</svg>
