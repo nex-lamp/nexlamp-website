@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </linearGradient>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1b3a5c" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+    <marker id="ar2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4fd1c5"/>
+    </marker>
+  </defs>
+  <rect width="900" height="640" fill="url(#bg2)"/>
+  <rect width="900" height="640" fill="url(#grid2)"/>
+
+  <text x="450" y="48" text-anchor="middle" fill="#e8f2ff" font-family="monospace" font-size="26" font-weight="bold">换光猫后的恢复顺序：先网关，后末端</text>
+  <text x="450" y="76" text-anchor="middle" fill="#7fa8d0" font-family="monospace" font-size="14">顺序对了不到 10 分钟，顺序错了折腾一整晚（案例：40 台救回 37 台）</text>
+
+  <!-- 步骤1 -->
+  <rect x="50" y="104" width="800" height="76" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="72" y="134" fill="#4fd1c5" font-family="monospace" font-size="16" font-weight="bold">① 先定路由器，别动设备</text>
+  <text x="72" y="162" fill="#c9d8e8" font-family="monospace" font-size="14">名称、密码、加密方式、频段一次定好写下来——l/1、O/0 别抄错</text>
+  <path d="M450 180 L450 204" stroke="#4fd1c5" stroke-width="2" marker-end="url(#ar2)"/>
+
+  <!-- 步骤2 -->
+  <rect x="50" y="206" width="800" height="76" rx="10" fill="#0e2138" stroke="#4fd1c5" stroke-width="2"/>
+  <text x="72" y="236" fill="#4fd1c5" font-family="monospace" font-size="16" font-weight="bold">② 网关/桥接器最先回连（关键）</text>
+  <text x="72" y="264" fill="#c9d8e8" font-family="monospace" font-size="14">网关一回来，挂它底下的 Zigbee 传感器集体沾光变绿——它们不自己连 WiFi</text>
+  <path d="M450 282 L450 306" stroke="#4fd1c5" stroke-width="2" marker-end="url(#ar2)"/>
+
+  <!-- 步骤3 -->
+  <rect x="50" y="308" width="800" height="76" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="72" y="338" fill="#4fd1c5" font-family="monospace" font-size="16" font-weight="bold">③ 音箱 → ④ 摄像头门铃</text>
+  <text x="72" y="366" fill="#c9d8e8" font-family="monospace" font-size="14">音箱先回来可以在处理其余设备时用语音控制；摄像头门铃尽早恢复监看</text>
+  <path d="M450 384 L450 408" stroke="#4fd1c5" stroke-width="2" marker-end="url(#ar2)"/>
+
+  <!-- 步骤4 -->
+  <rect x="50" y="410" width="800" height="76" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="72" y="440" fill="#4fd1c5" font-family="monospace" font-size="16" font-weight="bold">⑤ 插座 / 灯具逐房间过</text>
+  <text x="72" y="468" fill="#c9d8e8" font-family="monospace" font-size="14">按房间勾清单，避免重置错灯泡；沿用相同设备名和房间，别让自动化"失忆"</text>
+  <path d="M450 486 L450 510" stroke="#4fd1c5" stroke-width="2" marker-end="url(#ar2)"/>
+
+  <!-- 步骤5 -->
+  <rect x="50" y="512" width="800" height="86" rx="10" fill="#0e2138" stroke="#f6ad55" stroke-width="2"/>
+  <text x="72" y="542" fill="#f6ad55" font-family="monospace" font-size="16" font-weight="bold">⑥ 最后：逐个打开自动化检查</text>
+  <text x="72" y="570" fill="#c9d8e8" font-family="monospace" font-size="14">重配后的设备可能被 App 当成"全新设备"，自动化看起来正常却不触发——</text>
+  <text x="72" y="588" fill="#7fa8d0" font-family="monospace" font-size="13">设备名/房间一致可少重教；语音助手按名称找设备，改名成本最高</text>
+
+  <text x="450" y="622" text-anchor="middle" fill="#5a7fa0" font-family="monospace" font-size="12">素材来源：clickbina / 数巢笔记 / 社区排查帖共识整理</text>
+</svg>

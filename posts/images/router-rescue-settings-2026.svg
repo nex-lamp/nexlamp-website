@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </linearGradient>
+    <pattern id="grid3" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1b3a5c" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="640" fill="url(#bg3)"/>
+  <rect width="900" height="640" fill="url(#grid3)"/>
+
+  <text x="450" y="48" text-anchor="middle" fill="#e8f2ff" font-family="monospace" font-size="26" font-weight="bold">换新路由器反而集体掉线？0 元修清单</text>
+  <text x="450" y="76" text-anchor="middle" fill="#7fa8d0" font-family="monospace" font-size="14">先确诊：只有"带不动型"才真要花钱，其余全部 0 元修</text>
+
+  <!-- 确诊 -->
+  <rect x="50" y="100" width="800" height="70" rx="10" fill="#0e2138" stroke="#f6ad55" stroke-width="1.5"/>
+  <text x="72" y="128" fill="#f6ad55" font-family="monospace" font-size="15" font-weight="bold">三类掉线，先分清再动手</text>
+  <text x="72" y="154" fill="#c9d8e8" font-family="monospace" font-size="13">断电型＝墙开关关了灯没电（假离线）｜设置型＝换机/组Mesh/升固件后开始掉｜带不动型＝越多越掉、路由器烫手</text>
+
+  <!-- 清单标题 -->
+  <text x="50" y="206" fill="#4fd1c5" font-family="monospace" font-size="17" font-weight="bold">设置型掉线 · 0 元修（按命中率从高到低）</text>
+
+  <!-- 清单 -->
+  <rect x="50" y="220" width="800" height="300" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="72" y="250" fill="#c9d8e8" font-family="monospace" font-size="14">□ 升固件：主路由和所有节点都升，日志里搜"IoT 设备连接稳定性"→ 观察 24h</text>
+  <text x="72" y="282" fill="#c9d8e8" font-family="monospace" font-size="14">□ 关双频合一：2.4G 单独 SSID，智能灯只连 2.4G 那个</text>
+  <text x="72" y="314" fill="#c9d8e8" font-family="monospace" font-size="14">□ 加密改 WPA2 + AES（太新的加密方式 IoT 设备不认）</text>
+  <text x="72" y="346" fill="#c9d8e8" font-family="monospace" font-size="14">□ 2.4G 频宽固定 20MHz；不开 WiFi7 模式、关 TWT</text>
+  <text x="72" y="378" fill="#c9d8e8" font-family="monospace" font-size="14">□ 信道手动锁 1 / 6 / 11 中最空的一个（WiFi 分析 App 扫一下）</text>
+  <text x="72" y="410" fill="#c9d8e8" font-family="monospace" font-size="14">□ Mesh 用户：节点改 AP 模式；别把 IoT 固定绑在某个子节点上</text>
+  <text x="72" y="442" fill="#c9d8e8" font-family="monospace" font-size="14">□ 设备超过三四十台：优先选带"专属 IoT 网络"功能的机型</text>
+  <text x="72" y="474" fill="#7fa8d0" font-family="monospace" font-size="13">改动一步观察一步，别一次全改完——改一步看一步你不知道是哪步起效</text>
+  <text x="72" y="500" fill="#7fa8d0" font-family="monospace" font-size="13">老路由过热也会降频掉线：装个风扇救过一栋楼（B站实测帖）</text>
+
+  <!-- 验收 -->
+  <rect x="50" y="540" width="800" height="70" rx="10" fill="#0e2138" stroke="#4fd1c5" stroke-width="1.5"/>
+  <text x="72" y="568" fill="#4fd1c5" font-family="monospace" font-size="15" font-weight="bold">验收标准（社区口径）</text>
+  <text x="72" y="594" fill="#c9d8e8" font-family="monospace" font-size="13">满带宽跑 15 分钟：App 离线数＝0、开关 1 秒内响应、远端设备仍在线——三条全中才算修好</text>
+
+  <text x="450" y="630" text-anchor="middle" fill="#5a7fa0" font-family="monospace" font-size="12">素材来源：smzdm 掉线汇总帖 / B站实测帖 / 社区经验整理，非国标</text>
+</svg>

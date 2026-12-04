@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1b3a5c" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <rect width="900" height="620" fill="url(#grid)"/>
+
+  <text x="450" y="48" text-anchor="middle" fill="#e8f2ff" font-family="monospace" font-size="26" font-weight="bold">改名救回之后：救不回的三种"死法"</text>
+  <text x="450" y="76" text-anchor="middle" fill="#7fa8d0" font-family="monospace" font-size="14">对照症状找病因，别再对着灯泡重启十遍</text>
+
+  <!-- 死法一 -->
+  <rect x="50" y="104" width="800" height="150" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="72" y="136" fill="#f6ad55" font-family="monospace" font-size="17" font-weight="bold">死法一 · 热点配网：名字照抄也连不上</text>
+  <text x="72" y="166" fill="#c9d8e8" font-family="monospace" font-size="14">症状：全家都活了，就这一台灯还灰着</text>
+  <text x="72" y="192" fill="#c9d8e8" font-family="monospace" font-size="14">病因：当年师傅拿自己手机热点给它配的网，热点默认 5GHz</text>
+  <text x="72" y="218" fill="#7fa8d0" font-family="monospace" font-size="13">药方：连按五下开关重置，走一遍配网流程，前后约 3 分钟（案例口径）</text>
+  <text x="72" y="240" fill="#7fa8d0" font-family="monospace" font-size="13">教训：配网记录里存着每台设备当年连的是哪个名字</text>
+
+  <!-- 死法二 -->
+  <rect x="50" y="274" width="800" height="150" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="72" y="306" fill="#f6ad55" font-family="monospace" font-size="17" font-weight="bold">死法二 · 信号临界：登录救得了，画质救不了</text>
+  <text x="72" y="336" fill="#c9d8e8" font-family="monospace" font-size="14">症状：App 显示在线，画面一直转圈 / 回连后时好时坏</text>
+  <text x="72" y="362" fill="#c9d8e8" font-family="monospace" font-size="14">病因：设备在信号边缘（案例里车库摄像头只有两格），不是配网问题</text>
+  <text x="72" y="388" fill="#c9d8e8" font-family="monospace" font-size="14">药方：断电重启能缓一时，根治靠加节点补覆盖</text>
+  <text x="72" y="410" fill="#7fa8d0" font-family="monospace" font-size="13">口诀：信号边缘的设备，改名救得了登录，救不了画质</text>
+
+  <!-- 死法三 -->
+  <rect x="50" y="444" width="800" height="150" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <text x="72" y="476" fill="#f6ad55" font-family="monospace" font-size="17" font-weight="bold">死法三 · 账号死锁：WiFi 连上了图标却是灰的</text>
+  <text x="72" y="506" fill="#c9d8e8" font-family="monospace" font-size="14">症状：设备明明在线，家人账号里死活加不进来</text>
+  <text x="72" y="532" fill="#c9d8e8" font-family="monospace" font-size="14">病因：装机人用自己手机账号配的网，设备归他的账号管（案例：窗帘电机）</text>
+  <text x="72" y="558" fill="#c9d8e8" font-family="monospace" font-size="14">药方：让原账号在 App 里删掉这台设备，家人重新绑定</text>
+  <text x="72" y="580" fill="#7fa8d0" font-family="monospace" font-size="13">口诀：装机的人用谁的手机配网，设备就归谁——交接时这笔账要算清</text>
+
+  <text x="450" y="606" text-anchor="middle" fill="#5a7fa0" font-family="monospace" font-size="12">素材来源：数巢笔记换路由器实战案例 / 社区经验整理，非国标</text>
+</svg>
