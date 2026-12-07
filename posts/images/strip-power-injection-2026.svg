@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1b3a5c" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <rect width="900" height="620" fill="url(#grid)"/>
+
+  <text x="450" y="50" text-anchor="middle" fill="#e8f2ff" font-family="monospace" font-size="26" font-weight="bold">补电是并联，不是串联</text>
+  <text x="450" y="78" text-anchor="middle" fill="#7fa8d0" font-family="monospace" font-size="14">电源配大只管寿命，不解决压降</text>
+
+  <!-- 正确：并联 -->
+  <rect x="40" y="108" width="400" height="230" rx="10" fill="#0e2138" stroke="#34d399" stroke-width="2"/>
+  <text x="240" y="142" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="18" font-weight="bold">✓ 正确：中间并联补电</text>
+  <rect x="70" y="190" width="340" height="22" rx="4" fill="#1a3050"/>
+  <rect x="70" y="190" width="100" height="22" fill="#2a7a5a"/>
+  <rect x="170" y="190" width="100" height="22" fill="#2a7a5a"/>
+  <rect x="270" y="190" width="100" height="22" fill="#2a7a5a"/>
+  <rect x="370" y="190" width="40" height="22" fill="#2a7a5a"/>
+  <circle cx="90" cy="201" r="6" fill="#7fe3c0"/>
+  <circle cx="190" cy="201" r="6" fill="#7fe3c0"/>
+  <circle cx="290" cy="201" r="6" fill="#7fe3c0"/>
+  <circle cx="390" cy="201" r="6" fill="#7fe3c0"/>
+  <line x1="90" y1="240" x2="90" y2="262" stroke="#34d399" stroke-width="2"/>
+  <line x1="290" y1="240" x2="290" y2="262" stroke="#34d399" stroke-width="2"/>
+  <rect x="62" y="262" width="56" height="30" rx="5" fill="#134e3a" stroke="#34d399"/>
+  <text x="90" y="282" text-anchor="middle" fill="#7fe3c0" font-family="monospace" font-size="12">电源</text>
+  <rect x="262" y="262" width="56" height="30" rx="5" fill="#134e3a" stroke="#34d399"/>
+  <text x="290" y="282" text-anchor="middle" fill="#7fe3c0" font-family="monospace" font-size="12">补电</text>
+  <text x="62" y="318" fill="#9fc0dd" font-family="monospace" font-size="13">同相位、同电压，各自供一段，亮度一致</text>
+
+  <!-- 错误：串联 -->
+  <rect x="460" y="108" width="400" height="230" rx="10" fill="#0e2138" stroke="#f87171" stroke-width="2"/>
+  <text x="660" y="142" text-anchor="middle" fill="#f87171" font-family="monospace" font-size="18" font-weight="bold">✗ 错误：首尾串起来</text>
+  <rect x="490" y="190" width="340" height="22" rx="4" fill="#1a3050"/>
+  <rect x="490" y="190" width="130" height="22" fill="#4a7a4a"/>
+  <rect x="620" y="190" width="110" height="22" fill="#7a6a3a"/>
+  <rect x="730" y="190" width="100" height="22" fill="#8a4a2a"/>
+  <text x="490" y="238" fill="#9fc0dd" font-family="monospace" font-size="12">亮</text>
+  <text x="830" y="238" text-anchor="end" fill="#f87171" font-family="monospace" font-size="12">越串越暗</text>
+  <text x="482" y="270" fill="#cfe2f5" font-family="monospace" font-size="13">电流共用一路，压降叠加</text>
+  <text x="482" y="298" fill="#cfe2f5" font-family="monospace" font-size="13">恒流灯带中途并联会破坏恒流环路</text>
+  <text x="482" y="326" fill="#f6ad55" font-family="monospace" font-size="13">恒流只能分段独立供电</text>
+
+  <!-- 注入周期 -->
+  <rect x="40" y="362" width="820" height="100" rx="10" fill="#122540" stroke="#2b5686" stroke-width="1.5"/>
+  <text x="62" y="392" fill="#e8f2ff" font-family="monospace" font-size="16" font-weight="bold">注入周期（按长度）</text>
+  <text x="62" y="424" fill="#7fe3c0" font-family="monospace" font-size="15">5V 每 2–3 米　·　12V 每 8–10 米　·　24V 每 15–20 米</text>
+  <text x="62" y="450" fill="#9fc0dd" font-family="monospace" font-size="13">峰值电流＝灯珠数×60mA，留 20–30% 余量；保险丝 5V 每路5A、12V 每路3A</text>
+
+  <!-- 验货三问 -->
+  <rect x="40" y="482" width="820" height="100" rx="10" fill="#122540" stroke="#2b5686" stroke-width="1.5"/>
+  <text x="62" y="512" fill="#e8f2ff" font-family="monospace" font-size="16" font-weight="bold">买前验货三问</text>
+  <text x="62" y="542" fill="#fbbf24" font-family="monospace" font-size="14">① 封装胶材质（硅胶优先）　② 芯片批次（大牌光衰慢）　③ PCB 铜厚（1oz 以上载流强）</text>
+  <text x="62" y="568" fill="#7fa8d0" font-family="monospace" font-size="13">同样标 WS2812B，2 盎司双面铜箔比 1 盎司单面压降小接近一半</text>
+</svg>

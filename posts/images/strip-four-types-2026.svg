@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1b2e"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0 L0 0 0 40" fill="none" stroke="#1b3a5c" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <rect width="900" height="620" fill="url(#grid)"/>
+
+  <text x="450" y="50" text-anchor="middle" fill="#e8f2ff" font-family="monospace" font-size="26" font-weight="bold">四种灯带怎么选：先看装在哪，再看要什么光</text>
+  <text x="450" y="78" text-anchor="middle" fill="#7fa8d0" font-family="monospace" font-size="14">别追"高级"，四选一对照表</text>
+
+  <!-- WS2812B -->
+  <rect x="40" y="108" width="400" height="150" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <rect x="40" y="108" width="6" height="150" fill="#38bdf8"/>
+  <text x="62" y="140" fill="#38bdf8" font-family="monospace" font-size="19" font-weight="bold">WS2812B</text>
+  <text x="62" y="168" fill="#cfe2f5" font-family="monospace" font-size="14">5V · 每颗可寻址 · 生态最成熟</text>
+  <text x="62" y="194" fill="#9fc0dd" font-family="monospace" font-size="13">低压更安全，短距离成本最低</text>
+  <text x="62" y="224" fill="#f6ad55" font-family="monospace" font-size="14" font-weight="bold">适合：5米内 · 要动态跑马灯效</text>
+
+  <!-- SK6812 RGBW -->
+  <rect x="460" y="108" width="400" height="150" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <rect x="460" y="108" width="6" height="150" fill="#a78bfa"/>
+  <text x="482" y="140" fill="#a78bfa" font-family="monospace" font-size="19" font-weight="bold">SK6812 RGBW</text>
+  <text x="482" y="168" fill="#cfe2f5" font-family="monospace" font-size="14">RGB 多一颗独立白光芯片</text>
+  <text x="482" y="194" fill="#9fc0dd" font-family="monospace" font-size="13">白光纯净不发紫，洗墙更干净</text>
+  <text x="482" y="224" fill="#f6ad55" font-family="monospace" font-size="14" font-weight="bold">适合：要真白光 · 洗墙质感</text>
+
+  <!-- WS2815 -->
+  <rect x="40" y="278" width="400" height="150" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <rect x="40" y="278" width="6" height="150" fill="#34d399"/>
+  <text x="62" y="310" fill="#34d399" font-family="monospace" font-size="19" font-weight="bold">WS2815</text>
+  <text x="62" y="338" fill="#cfe2f5" font-family="monospace" font-size="14">12V · 电流仅为5V方案的40%</text>
+  <text x="62" y="364" fill="#9fc0dd" font-family="monospace" font-size="13">断点续传：一颗坏，整条不灭</text>
+  <text x="62" y="394" fill="#f6ad55" font-family="monospace" font-size="14" font-weight="bold">适合：超5–8米 · 木作封闭难检修</text>
+
+  <!-- COB -->
+  <rect x="460" y="278" width="400" height="150" rx="10" fill="#0e2138" stroke="#22456e" stroke-width="1.5"/>
+  <rect x="460" y="278" width="6" height="150" fill="#fbbf24"/>
+  <text x="482" y="310" fill="#fbbf24" font-family="monospace" font-size="19" font-weight="bold">COB</text>
+  <text x="482" y="338" fill="#cfe2f5" font-family="monospace" font-size="14">芯片直邦 · 出光连续无颗粒</text>
+  <text x="482" y="364" fill="#9fc0dd" font-family="monospace" font-size="13">整条同色，做不了逐颗动画</text>
+  <text x="482" y="394" fill="#f6ad55" font-family="monospace" font-size="14" font-weight="bold">适合：均匀白光 · 不变色</text>
+
+  <!-- 底部判断线 -->
+  <rect x="40" y="452" width="820" height="130" rx="10" fill="#122540" stroke="#2b5686" stroke-width="1.5"/>
+  <text x="62" y="484" fill="#e8f2ff" font-family="monospace" font-size="17" font-weight="bold">一条快判线：眼睛会不会在 30 厘米内看到灯带本身？</text>
+  <text x="62" y="516" fill="#7fe3c0" font-family="monospace" font-size="14">看得见（柜内/台面/背景墙）→ COB 连续光带；只看到反射光（天花灯槽）→ SMD 就够，还便宜</text>
+  <text x="62" y="548" fill="#f6ad55" font-family="monospace" font-size="14">纠正：COB 不一定更亮。亮度看芯片与驱动，选 COB 是为了"发光连续"，不是亮度</text>
+</svg>
